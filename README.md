@@ -10,7 +10,11 @@
  4. Фильтрация: Бот сравнивает день и месяц рождения каждого сотрудника с текущей датой.
  5. Уведомление: При нахождении совпадений бот создает и отправляет отчет.
 
-Литература:
-1. https://www.kt-team.ru/blog/coupling-cohesion-and-it-monoliths
-2. https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/
-3. https://medium.com/german-gorelkin/low-coupling-high-cohesion-d36369fb1be9
+# Литература:
+ 1. https://www.kt-team.ru/blog/coupling-cohesion-and-it-monoliths
+ 2. https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/
+ 3. https://medium.com/german-gorelkin/low-coupling-high-cohesion-d36369fb1be9
+
+# Ожидаемое решение:
+ 1. Архитектурная концепция.
+ 2. Техническая реализация.
