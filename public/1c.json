@@ -1,0 +1,40 @@
+{
+  "response": [
+    {
+      "id": "154325",
+      "name": "Александр Кот-Воркот",
+      "birthDate": "19900421",
+      "email": "alex_meow@example.com"
+    },
+    {
+      "id": "2123123",
+      "name": "Елена Любительница Кофеина",
+      "birthDate": "19901225",
+      "email": "elena_espresso@example.com"
+    },
+    {
+      "id": "224352",
+      "name": "Елена Премудрая-Очевидность",
+      "birthDate": "19900424",
+      "email": "elena_cap@example.com"
+    },
+    {
+      "id": "3457457",
+      "name": "Дмитрий «Я-Просто-Посмотреть»",
+      "birthDate": "19900421",
+      "email": "dima_viewer@example.com"
+    },
+    {
+      "id": "4234535",
+      "name": "Мария Скейлер-Овертаймова",
+      "birthDate": "19900424",
+      "email": "masha_workaholic@example.com"
+    },
+    {
+      "id": "57890987",
+      "name": "Игорь Костыль-Продакшн",
+      "birthDate": "19900424",
+      "email": "igor_fix@example.com"
+    }
+  ]
+}

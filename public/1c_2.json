@@ -1,0 +1,34 @@
+{
+  "response": [
+    {
+      "id": "14362436",
+      "name": "Александр Македонский-Питерский",
+      "birthDate": "24.04.1996",
+      "email": "alex_tsar@example.com"
+    },
+    {
+      "id": "224352",
+      "name": "Елена Премудрая-Очевидность",
+      "birthDate": "12.12.1990",
+      "email": "elena_cap@example.com"
+    },
+    {
+      "id": "32346246",
+      "name": "Дмитрий «Пакет-со-Скидкой»",
+      "birthDate": "21.04.1997",
+      "email": "dima_full_price@example.com"
+    },
+    {
+      "id": "67346774",
+      "name": "Мария Мармеладовна",
+      "birthDate": "21.04.2000",
+      "email": "masha_sticky@example.com"
+    },
+    {
+      "id": "534234423",
+      "name": "Игорь Синий Экран",
+      "birthDate": "04.08.2011",
+      "email": "igor_bsod@example.com"
+    }
+  ]
+}
