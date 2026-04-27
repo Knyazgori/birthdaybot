@@ -11,6 +11,6 @@
  5. Уведомление: При нахождении совпадений бот создает и отправляет отчет.
 
 Литература:
-https://www.kt-team.ru/blog/coupling-cohesion-and-it-monoliths
-https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/
-https://medium.com/german-gorelkin/low-coupling-high-cohesion-d36369fb1be9
+1. https://www.kt-team.ru/blog/coupling-cohesion-and-it-monoliths
+2. https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/
+3. https://medium.com/german-gorelkin/low-coupling-high-cohesion-d36369fb1be9
