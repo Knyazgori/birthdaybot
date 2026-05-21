@@ -29,6 +29,18 @@
       "name": "Игорь Синий Экран",
       "birthDate": "04.08.2011",
       "email": "igor_bsod@example.com"
+    },
+    {
+      "id": "93330001",
+      "name": "Анастасия Хочу-На-Удалёнку",
+      "birthDate": "21.05.1989",
+      "email": "nastya_remote@example.com"
+    },
+    {
+      "id": "93330002",
+      "name": "Роман Архитектор-Микросервисов",
+      "birthDate": "21.05.1984",
+      "email": "roma_microservices@example.com"
     }
   ]
 }

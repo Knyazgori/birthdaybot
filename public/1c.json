@@ -35,6 +35,18 @@
       "name": "Игорь Костыль-Продакшн",
       "birthDate": "19900424",
       "email": "igor_fix@example.com"
+    },
+    {
+      "id": "91110001",
+      "name": "Тимур Релиз-в-Пятницу",
+      "birthDate": "19880521",
+      "email": "timur_friday_deploy@example.com"
+    },
+    {
+      "id": "91110002",
+      "name": "Светлана Без-Тестов-Не-Мерджу",
+      "birthDate": "19950521",
+      "email": "sveta_qa@example.com"
     }
   ]
 }

@@ -9,7 +9,6 @@
     {
       "id": "28768678",
       "name": "Анна «Я-Только-Спросить»",
-
       "birthDate": "1999-04-24",
       "email": "anna_queue@example.com"
     },
@@ -30,6 +29,18 @@
       "name": "Никита «Где-Тут-Печеньки»",
       "birthDate": "1997-11-28",
       "email": "nik_cookie_monster@example.com"
+    },
+    {
+      "id": "92220001",
+      "name": "Полина Стендап-На-15-Минут",
+      "birthDate": "1992-05-21",
+      "email": "polina_standup@example.com"
+    },
+    {
+      "id": "92220002",
+      "name": "Глеб «Это-Не-Баг-А-Фича»",
+      "birthDate": "2000-05-21",
+      "email": "gleb_feature@example.com"
     }
   ]
 }
